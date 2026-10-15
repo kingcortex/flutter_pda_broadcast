@@ -280,7 +280,7 @@ MIT License - voir le fichier [LICENSE](LICENSE) pour plus de détails.
 
 ## 👤 Auteur
 
-Votre Nom - [@votre_twitter](https://twitter.com/votre_twitter)
+Votre Nom - [@Souleymane Diomandé](https://x.com/Iam_souleymaned)
 
 Projet : [https://github.com/kingcortex/flutter_pda_broadcast](https://github.com/kingcortex/flutter_pda_broadcast)
 
